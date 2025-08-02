@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>User Registration</title>
+  <title>Registration</title>
   <style>
     body {
       height: 100vh;
@@ -15,7 +15,7 @@
       padding: 20px;
       border: 1px solid #ccc;
       border-radius: 5px;
-      background: #f9f9f9;
+      background: blue;
     }
     input, select, button {
       display: block;
